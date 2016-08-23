@@ -1,6 +1,5 @@
 Modify RUNALL.sh script to fetch each co-author network from Pubmed as well as Pubmed Central. 
 
-Open and modify RUNALL.sh to list query terms and output folder.
 ```
 #! /usr/bin/env bash
 set -u
