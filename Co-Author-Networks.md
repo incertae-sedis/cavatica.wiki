@@ -1,3 +1,8 @@
+**Key**
+* Papers are represented by black nodes
+* Authors are represented by green or yellow nodes
+* Authors who published more than one paper using the tool is highlighted in yellow
+
 ##Cytoscape
 [[https://github.com/j23414/cavatica/blob/master/IMGS/cytoscape.png|alt=IPA]]
 ##IPA
