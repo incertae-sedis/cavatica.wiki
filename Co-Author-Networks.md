@@ -3,6 +3,18 @@
 * Authors are represented by green or yellow nodes
 * Authors who published more than one paper using the tool is highlighted in yellow
 
+|Network Software | First Release | Publications (1996-2016)|Authors |
+|---|---|---|---|
+|Cytoscape|2002|573|2831|
+|IPA|2003|462|3238|
+|Pathway Studio||218|1213|
+|VisANT|2003|18|76|
+|Gephi|2008|14|74|
+|GraphViz|Before 2000|17|74|
+|Neo4j|2007|8|37|
+|igraph|2006|2|10|
+|GraphLab|2009|2|7|
+
 ##Cytoscape
 [[https://github.com/j23414/cavatica/blob/master/IMGS/cytoscape.png|alt=IPA]]
 ##IPA
