@@ -18,21 +18,17 @@
 ## Network Tool Addition
 [[https://github.com/j23414/cavatica/blob/master/IMGS/layered.png|alt=Added]]
 
-##Cytoscape
-[[https://github.com/j23414/cavatica/blob/master/IMGS/cytoscape.png|alt=IPA]]
-##IPA
-[[https://github.com/j23414/cavatica/blob/master/IMGS/IPA.png|alt=IPA]]
-#Pathway Studio
-[[https://github.com/j23414/cavatica/blob/master/IMGS/pathway.png|alt=IPA]]
-#VisANT
-[[https://github.com/j23414/cavatica/blob/master/IMGS/VisANT.png|alt=IPA]]
-#GraphViz
-[[https://github.com/j23414/cavatica/blob/master/IMGS/graphviz.png|alt=IPA]]
-#Gephi
-[[https://github.com/j23414/cavatica/blob/master/IMGS/gephi.png|alt=IPA]]
-#Neo4j
-[[https://github.com/j23414/cavatica/blob/master/IMGS/neo4j.png|alt=IPA]]
-#igraph
-[[https://github.com/j23414/cavatica/blob/master/IMGS/igraph.png|alt=IPA]]
-#GraphLab
-[[https://github.com/j23414/cavatica/blob/master/IMGS/graphlab.png|alt=IPA]]
+## Each Co-Author network facetted by Network Analysis Tool
+
+<img src="https://github.com/j23414/cavatica/blob/master/IMGS/cytoscape.png" width="300" alt="Cytoscape"> <img src="https://github.com/j23414/cavatica/blob/master/IMGS/IPA.png" width="300" alt="IPA"> <img src="https://github.com/j23414/cavatica/blob/master/IMGS/pathway.png" width="300" alt="Pathway Studio">
+
+Cytoscape | Ingenuity Pathway Analysis (IPA) | Pathway Studio
+
+<img src="https://github.com/j23414/cavatica/blob/master/IMGS/VisANT.png" width="300" alt="VisANT"> <img src="https://github.com/j23414/cavatica/blob/master/IMGS/graphviz.png" width="300" alt="GraphViz"> <img src="https://github.com/j23414/cavatica/blob/master/IMGS/gephi.png" width="300" alt="Gephi">
+
+VisANT | GraphViz | Gephi
+
+<img src="https://github.com/j23414/cavatica/blob/master/IMGS/neo4j.png" width="300" alt="neo4j"> <img src="https://github.com/j23414/cavatica/blob/master/IMGS/igraph.png" width="300" alt="igraph"> <img src="https://github.com/j23414/cavatica/blob/master/IMGS/graphlab.png" width="300" alt="graphlab">
+
+Neo4j | igraph | GraphLab
+
