@@ -8,7 +8,7 @@
 |Cytoscape|2002|712|3605|
 |IPA|2003|1629|11057|
 |Pathway Studio|2003|209|1381|
-|VisANT|2003|226|1422|
+|VisANT|2003|266|1422|
 |Gephi|2008|20|99|
 |GraphViz|Before 2000|18|78|
 |Neo4j|2007|11|47|
