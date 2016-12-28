@@ -5,14 +5,14 @@
 
 |Network Software | First Release | Publications (1996-2016)|Authors |
 |---|---|---|---|
-|Cytoscape|2002|573|2831|
-|IPA|2003|462|3238|
-|Pathway Studio|2003|176|1017|
-|VisANT|2003|18|76|
-|Gephi|2008|14|74|
-|GraphViz|Before 2000|17|74|
-|Neo4j|2007|8|37|
-|igraph|2006|2|10|
+|IPA|2003|1634|11096|
+|Cytoscape|2002|716|3458|
+|Pathway Studio|2003|84|477|
+|VisANT|2003|16|67|
+|Gephi|2008|20|99|
+|GraphViz|Before 2000|18|78|
+|Neo4j|2007|11|47|
+|iGraph|2006|2|10|
 |GraphLab|2009|2|7|
 
 ## Network Tool Addition
