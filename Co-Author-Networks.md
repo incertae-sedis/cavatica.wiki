@@ -16,7 +16,8 @@
 |GraphLab|2009|2|7|
 
 ## Network Tool Addition
-[[https://github.com/j23414/cavatica/blob/master/IMG/Addar.png|alt=Added]]
+<img src="https://github.com/j23414/cavatica/blob/master/IMG/Adder.png" width="800" alt="Added">
+<!--[[https://github.com/j23414/cavatica/blob/master/IMG/Adder.png|alt=Added]]-->
 
 ## Each Co-Author network facetted by Network Analysis Tool
 
