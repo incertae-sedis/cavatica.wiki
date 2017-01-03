@@ -20,23 +20,23 @@
 
 ## Each Co-Author network facetted by Network Analysis Tool
 
-<img src="https://github.com/j23414/cavatica/blob/master/IMGS/cytoscape.png" width="300" alt="Cytoscape"> <img src="https://github.com/j23414/cavatica/blob/master/IMGS/IPA.png" width="300" alt="IPA"> 
+<img src="https://github.com/j23414/cavatica/blob/master/IMG/Ingenuity.png" width="300" alt="Cytoscape"> <img src="https://github.com/j23414/cavatica/blob/master/IMG/Cytoscape.png" width="300" alt="IPA"> 
 
-Cytoscape | Ingenuity Pathway Analysis (IPA) 
+Ingenuity Pathway Analysis (IPA) | Cytoscape
 
-<img src="https://github.com/j23414/cavatica/blob/master/IMGS/pathway.png" width="300" alt="Pathway Studio"> <img src="https://github.com/j23414/cavatica/blob/master/IMGS/VisANT.png" width="300" alt="VisANT"> 
+<img src="https://github.com/j23414/cavatica/blob/master/IMG/Pathway.png" width="300" alt="Pathway Studio"> <img src="https://github.com/j23414/cavatica/blob/master/IMG/Gephi.png" width="300" alt="VisANT"> 
 
-Pathway Studio | VisANT 
+Pathway Studio | Gephi 
 
-<img src="https://github.com/j23414/cavatica/blob/master/IMGS/graphviz.png" width="300" alt="GraphViz"> <img src="https://github.com/j23414/cavatica/blob/master/IMGS/gephi.png" width="300" alt="Gephi">
+<img src="https://github.com/j23414/cavatica/blob/master/IMG/GraphViz.png" width="300" alt="GraphViz"> <img src="https://github.com/j23414/cavatica/blob/master/IMG/VisANT.png" width="300" alt="Gephi">
 
- GraphViz | Gephi
+ GraphViz | VisANT
 
-<img src="https://github.com/j23414/cavatica/blob/master/IMGS/neo4j.png" width="300" alt="neo4j"> <img src="https://github.com/j23414/cavatica/blob/master/IMGS/igraph.png" width="300" alt="igraph"> 
+<img src="https://github.com/j23414/cavatica/blob/master/IMG/Neo4j.png" width="300" alt="neo4j"> <img src="https://github.com/j23414/cavatica/blob/master/IMG/iGraph.png" width="300" alt="igraph"> 
 
 Neo4j | igraph
 
-<img src="https://github.com/j23414/cavatica/blob/master/IMGS/graphlab.png" width="300" alt="graphlab">
+<img src="https://github.com/j23414/cavatica/blob/master/IMG/GraphLab.png" width="300" alt="graphlab">
 
 GraphLab
 
