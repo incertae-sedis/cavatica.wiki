@@ -13,5 +13,3 @@
 <img src="https://github.com/j23414/cavatica/blob/master/IMG/GraphLab-degree.png" width="600" alt="Cytoscape">
 
 <img src="https://github.com/j23414/cavatica/blob/master/IMG/iGraph-degree.png" width="600" alt="Cytoscape">
-
-<img src="https://github.com/j23414/cavatica/blob/master/IMG/Cytoscape-degree.png" width="600" alt="Cytoscape">
