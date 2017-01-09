@@ -1,6 +1,6 @@
 |Software|PubMed|PubMedCentral|PatternMatch1| PatternMatch2 | NoAuthors| Clusters |
 |---|---|---|---|---|---|---|
-|IPA| 1634 | 12085| 4770 | 4930 | 16 |1438|
+|IPA| 1634 | 12085| 4770 | 4930 | 16 |1438 (check input)|
 |Cytoscape| 716 | 8108| 5479| 5670 | 7 |1657|
 |Pathway Studio| 84 | 5220| 335| 339| 0 |185|
 |Gephi| 20 | 458| 330| 333| 1 |265|
