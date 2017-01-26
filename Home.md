@@ -10,10 +10,10 @@ Welcome to the cavatica wiki!
 
 * **Ebot** generates perl scripts to fetch data from both PubMed and PubMed Central. The tool is hosted at NCBI.
 
-* **RISmed** is an R package that fetches data from PubMed. Have not found functionality for PubMed Central.
+* **RISmed** is an R package that fetches data from PubMed. I have not found functionality for PubMed Central but please contact me if some one has more info on this.
 
 ## Graph Analysis
 
 * **Mango** is a multi-network visualization and analysis environment. The tool provides a graph exploration language (GEL) and multi-graph mathematics to combine/compare graphs and their attributes.
 
-* **iGraph** is a C package although api's exist in R and python. Provides graph centrality measures and other network statistics.
+* **iGraph** is a C package although API's exist in R and python. Provides graph centrality measures and other network statistics.
