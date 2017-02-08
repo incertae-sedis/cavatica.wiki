@@ -1,4 +1,4 @@
-<img src="https://github.com/j23414/cavatica/blob/master/IMG/Ingenuity%2BPathway%2BAnalysis-pubmedcounts.png" width="400" alt="IPA PubMed"> <img src="https://github.com/j23414/cavatica/blob/master/IMG/Ingenuity%2BPathway%2BAnalysis-full-pubmedcounts.png" width="400" alt="IPA PubMed Central"> 
+<img src="https://github.com/j23414/cavatica/blob/master/IMG/Ingenuity%2BPathway%2BAnalysis-pubmedcounts.png" width="320" alt="IPA PubMed"> <img src="https://github.com/j23414/cavatica/blob/master/IMG/Ingenuity%2BPathway%2BAnalysis-full-pubmedcounts.png" width="320" alt="IPA PubMed Central"> 
 
 <img src="https://github.com/j23414/cavatica/blob/master/IMG/Cytoscape-pubmedcounts.png" width="400" alt="IPA PubMed"> <img src="https://github.com/j23414/cavatica/blob/master/IMG/Cytoscape-full-pubmedcounts.png" width="400" alt="IPA PubMed Central">
 
