@@ -20,3 +20,5 @@ Welcome to the Cavatica wiki!
 
 ## Pipeline
 
+<img src="https://github.com/j23414/cavatica/blob/master/IMG/plan.png" width="600" alt="Plan">
+
