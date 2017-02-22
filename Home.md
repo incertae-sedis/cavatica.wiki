@@ -1,4 +1,4 @@
-Welcome to the cavatica wiki!
+Welcome to the Cavatica wiki!
 
 ## Data Source
 
@@ -17,3 +17,6 @@ Welcome to the cavatica wiki!
 * **Mango Graph Studio** is a multi-network visualization and analysis environment. The tool provides a graph exploration language (GEL) and multi-graph mathematics to combine/compare graphs and their attributes.
 
 * **iGraph** is a C package although API's exist in R and python. Provides graph centrality measures and other network statistics. I was hoping to use these measures to identify multi-tool authors but did not finish.
+
+## Pipeline
+
