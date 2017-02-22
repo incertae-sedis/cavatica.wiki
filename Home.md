@@ -2,9 +2,9 @@ Welcome to the cavatica wiki!
 
 ## Data Source
 
-* **Pubmed** is a public repository of abstract and metadata for literature in the medical and biological field. Entries have a pubmed id (**pmid**). Query terms are matched against keywords and abstract text. 
+* **Pubmed** is a public repository of abstract and metadata for literature in the medical and biological field. Entries have a pubmed id (**pmid**). Query terms are matched against title, keywords and abstract text. 
 
-* **Pubmed Central** is a public repository containing literature fulltext in the medical and biological field. Entries have a pubmed central id (**pmcid**) and are not to be confused with the pubmed id. Query terms are matched against the full text of the document and therefore often returns more results than Pubmed. 
+* **Pubmed Central** is a public repository containing literature fulltext in the medical and biological field. Entries have a pubmed central id (**pmcid**) and are not to be confused with the pubmed id. Query terms are matched against the full text of the document and therefore often returns more results than Pubmed. Will also return results if keyword matches to reference titles which may need need to be filtered out.
 
 ## API's
 
@@ -14,6 +14,6 @@ Welcome to the cavatica wiki!
 
 ## Graph Analysis
 
-* **Mango** is a multi-network visualization and analysis environment. The tool provides a graph exploration language (GEL) and multi-graph mathematics to combine/compare graphs and their attributes.
+* **Mango Graph Studio** is a multi-network visualization and analysis environment. The tool provides a graph exploration language (GEL) and multi-graph mathematics to combine/compare graphs and their attributes.
 
-* **iGraph** is a C package although API's exist in R and python. Provides graph centrality measures and other network statistics.
+* **iGraph** is a C package although API's exist in R and python. Provides graph centrality measures and other network statistics. I was hoping to use these measures to identify multi-tool authors but did not finish.
